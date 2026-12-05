@@ -1,0 +1,32 @@
+Personal Budget Calculator
+
+Programming Language: Python 3.10+
+Frontend: Tkinter Desktop GUI
+Database: SQLite
+External Libraries: None required
+
+Software features
+- Income calculator: Record salary, freelance earnings, business income, and other income.
+- Expense management: Add housing, food, transport, utilities, shopping, healthcare, and custom expenses.
+- Monthly budget dashboard: Calculate total income, expenses, savings, and remaining balance.
+- 50/30/20 budgeting: Compare spending with the needs, wants, and savings budgeting guideline.
+- Budget allocation: Set category-specific spending limits.
+- Savings goals: Set a monthly savings target and track progress.
+- Visual charts: Display spending breakdowns and budget progress.
+- Financial indicators: Identify overspending and negative balances.
+- Multiple currencies: Select a currency symbol for display.
+- Local data storage: Save financial records using SQLite.
+- CSV export: Export budget records for spreadsheet analysis.
+- Offline application: No account, internet connection, or API key required.
+
+
+How to install and run
+1. Download and extract the ZIP file.
+2. Open the extracted folder in VS Code or a terminal.
+3. Run:
+Bash
+python personal_budget_calculator.py
+
+4. Add income and expenses in the Transactions tab.
+5. Set category budgets and savings goals.
+6. Open the Dashboard to review your finances.
